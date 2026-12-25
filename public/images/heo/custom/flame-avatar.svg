@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <linearGradient id="flameOuter" x1="36" y1="22" x2="92" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="45%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="52" y1="54" x2="76" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="16" y1="92" x2="112" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="64" fill="url(#bg)"/>
+  <ellipse cx="64" cy="68" rx="46" ry="18" transform="rotate(-24 64 68)" stroke="url(#orbit)" stroke-width="2.6"/>
+  <path d="M67 22C67 22 88 41 88 66C88 84.5 76.5 98 64 102C49.5 98 40 84 40 67.5C40 53.5 49 44 53.5 39C52.5 46.5 55.5 51 58.5 52.5C57.5 41.5 61.5 29.5 67 22Z" fill="url(#flameOuter)"/>
+  <path d="M65 55C65 55 75.5 65 75.5 76.5C75.5 85 70.2 91.5 64 93.5C57.5 91.5 52.5 85 52.5 77C52.5 69.5 57.5 63.5 60.5 61C60 65 61.8 67.8 63.5 68.5C63 63.2 63.6 58.5 65 55Z" fill="url(#flameInner)"/>
+  <circle cx="101" cy="51" r="4" fill="#38bdf8"/>
+  <circle cx="27" cy="84" r="2.8" fill="#fbbf24"/>
+</svg>
