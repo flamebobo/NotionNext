@@ -4,7 +4,7 @@ const CONFIG = {
 
   HEO_HOME_BANNER_ENABLE: true,
 
-  HEO_INFO_CARD_AVATAR_BLUR: true, // 文章详情页个人资料卡头像样式。true：显示为模糊装饰头像；false：与首页头像保持一致
+  HEO_INFO_CARD_AVATAR_BLUR: false, // 文章详情页个人资料卡头像样式。true：显示为模糊装饰头像；false：与首页头像保持一致
 
   HEO_COLOR_PRIMARY: '#4f65f0',
   HEO_COLOR_PRIMARY_HOVER: '#4f46e5',
@@ -24,10 +24,10 @@ const CONFIG = {
 
   // 首页顶部通知条滚动内容，如不需要可以留空 []
   HEO_NOTICE_BAR: [
-    { title: '🧭 认知边界专栏 · 每日用跨学科模型拓宽思维半径', url: '/category/知行合一' },
-    { title: '⚙️ 系统与 AI 架构 · 分布式调优、Agent 评测与工程实践', url: '/tag/技术' },
-    { title: '📈 产品与商业道术 · 穿透增长表象，看见结构性价值', url: '/category/商业道术' },
-    { title: '✨ 关于 Flame · 资深产品经理 × 系统架构师的立体名片', url: '/about' }
+    { title: '🧭 认知边界 · 用跨学科模型拓宽思维半径', url: '/category/知行合一' },
+    { title: '⚙️ 技术与 AI · Agent 评测与复杂系统架构', url: '/tag/技术' },
+    { title: '📈 商业洞察 · 穿透增长噪音，看见结构价值', url: '/category/商业道术' },
+    { title: '✨ 关于 Flame · 产品经理 × 架构师立体档案', url: '/about' }
   ],
 
   // 英雄区左右侧组件颠倒位置
@@ -38,7 +38,7 @@ const CONFIG = {
   // 英雄区(首页顶部大卡)
   HEO_HERO_TITLE_1: '产品思维',
   HEO_HERO_TITLE_2: '与系统架构',
-  HEO_HERO_TITLE_3: 'FLAME · PRODUCT × ARCHITECTURE × COGNITION',
+  HEO_HERO_TITLE_3: 'FLAME · PRODUCT × ARCH',
   HEO_HERO_TITLE_4: '跨界探索',
   HEO_HERO_TITLE_5: 'AI 原生研发 · 复杂系统 · 商业洞察',
   HEO_HERO_TITLE_LINK: '/about',
